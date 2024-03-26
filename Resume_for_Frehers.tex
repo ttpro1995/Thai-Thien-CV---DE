@@ -70,26 +70,70 @@
 % \\ - AutoML - A machine learning system, integrate with feature store, that automate the process of optimizing (ads) campaigns, designed to operate with minimal human intervention. I contributed in backend, data pipeline, model deployment.
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-\textbf{AutoML} \hfill {\em \textit{2022 - 2024}}
+\textbf{AutoML} (Team of 6) \hfill {\em \textit{2022 - 2024}}
+
 \begin{itemize}
     \item A machine learning system, integrate with feature store, that automate the process of optimizing (ads) campaigns, designed to operate with minimal human intervention.
+    \item \textit{My responsibilities}:
+    \begin{itemize}
+		   \item Make critical decision on project architecture, technology and how it should be build. 
+		   \item Design and implement big data pipeline to extract and preprocess features for training model. 
+              \item Implement AutoML algorithm based on specification from fellow data scientists. 
+              \item Design and implement continuous training and deployment workflow for models in production (MLOps).  
+              \item Write CI/CD pipeline to build and deploy (container group) in production environment.
+    \end{itemize}
     \item \textit{Techstack}:
     \begin{itemize}
         \item Modeling: Python - lightgbm, autogluon, numpy, pandas, matplotlib, pyspark
         \item Visualize and reporting: Python - pandas, numpy, matplotlib, plotly, papermill, jupyter notebook
-        \item Data Pipeline and Big Data: Retrain model monthly,  model inference with all Zalo user. Python - luigi scheduling, Scala (Spark), Hadoop, Kerberos
-        \item Backend: receive inference requests from multiple platform. Java Servlet
-        \item Database: use as operational database, Mongodb, MySql
+        \item Data Pipeline and Big Data: Python - luigi scheduling, Scala (Spark), Hadoop, Kerberos
+        \item Backend:  Java Servlet
+        \item Database: Mongodb, MySql
         \item Devops: git, docker, gitlab CI
     \end{itemize} 
-    \item \textit{Impact}: CR, CTR of ads campaigns increase from 25\% to 50\%. 
-    \item Awarded The Outstanding Project in 2023.
+    \item \textit{Impact}: CR, CTR of ads campaigns increase from 25\% to 50\%. The project is awarded The Outstanding Project in 2023.
 \end{itemize}
 
 
-\textbf{Lookalike} \hfill {\em \textit{2021 - 2022}}
+\textbf{Feature Store} (team of 4) \hfill {\em \textit{2021 - 2022}}
+\begin{itemize}
+    \item An initiation to centralize features across different teams for storing, processing, and accessing commonly used features, promoting feature reusability, feature discovery.
+    \item \textit{My responsibilities}:
+    \begin{itemize}
+       \item Make critical decision on project architecture, technology and how it should be build. 
+       \item Design and implement feature register, metadata store.
+       \item Design and Implement feature ingestion and feature extraction data pipeline (standardize features and optimize resources usage) 
+       \item Implement client SDK (python package library) allow data scientist to quickly extract feature and run experience on jupyter notebook 
+       \item Design and Implement backend microservice to integrate with 3rd party. 
+       \item Write CI/CD pipeline to build and deploy (container group) in production environment 
+    \end{itemize}
+        
+    \item \textit{Techstack}:
+    \begin{itemize}
+        \item Backend: Java Servlet
+        \item Data Pipeline and Big Data: Perform data extraction, transformation and ingestion.
+        \begin{itemize}
+            \item Scheduler: Python + Luigi 
+            \item Data transformation: Scala Spark 
+            \item Data Storage: Hadoop with Kerberos authentication.
+        \end{itemize}
+        \item MySQL as operational database and feature metadata.
+        \item Git, Docker, Gitlab CI
+    \end{itemize} 
+    \item \textit{Impact}: Drastically reduce time spent on feature engineering. Feature Store has become standard integration for Data Insight team. Currently, it is storing and serving about 1500 features. 
+\end{itemize}
+
+
+
+\textbf{Lookalike} (solo project) \hfill {\em \textit{2021 - 2022}}
 \begin{itemize}
     \item Build lookalike audience with custom filter conditions from given audience. The project help user expands their exist audiences.
+    \item \textit{My responsibilities}:
+    \begin{itemize}
+       \item Implement MinHash algorithm to find similarity between users vs given audience in context of big data.
+       \item Implement microservice to integrate with data management platform.
+       \item Implement workflow to generate lookalike audience on demand.
+    \end{itemize}
     \item \textit{Techstack}:
     \begin{itemize}
         \item Modeling: Python - lightgbm, numpy, pandas, matplotlib, pyspark
@@ -113,23 +157,6 @@
     \item \textit{Impact}: Use as feature for Milk Demand ads targeting, increase CR by 10-15\%.
 \end{itemize}
 
-\textbf{Feature Store} \hfill {\em \textit{2019 - 2023}}
-\begin{itemize}
-    \item An initiation to centralize features across different teams for storing, processing, and accessing commonly used features, promoting feature reusability, feature discovery.
-    \item \textit{Techstack}:
-    \begin{itemize}
-        \item Backend: Java Servlet
-        \item Data Pipeline and Big Data: Perform data extraction, transformation and ingestion.
-        \begin{itemize}
-            \item Scheduler: Python + Luigi 
-            \item Data transformation: Scala Spark 
-            \item Data Storage: Hadoop with Kerberos authentication.
-        \end{itemize}
-        \item MySQL as operational database and feature metadata.
-        \item Git, Docker, Gitlab CI
-    \end{itemize} 
-    \item \textit{Impact}: Drastically reduce time spent on feature engineering. Feature Store has become standard integration for Data Insight team. 
-\end{itemize}
 
 
 \textbf{Chatbot for Worldcup} \hfill {\em \textit{2017 - 2018}}
