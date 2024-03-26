@@ -11,6 +11,7 @@
 %----------------------------------------------------------------------------------------
 
 \documentclass{resume} % Use the custom resume.cls style
+\usepackage{enumitem} % https://stackoverflow.com/questions/3275622/latex-remove-spaces-between-items-in-list remove space
 \usepackage{hyperref}
 \usepackage[left=0.75in,top=0.6in,right=0.75in,bottom=0.6in]{geometry} % Document margins
 \newcommand{\tab}[1]{\hspace{.2667\textwidth}\rlap{#1}}
@@ -76,10 +77,10 @@
 
 \textbf{AutoML} (Team of 6) \hfill {\em \textit{2022 - 2024}}
 
-\begin{itemize}
+\begin{itemize} [noitemsep,nolistsep]
     \item A machine learning system, integrate with feature store, that automate the process of optimizing (ads) campaigns, designed to operate with minimal human intervention.
     \item \textit{My responsibilities}:
-    \begin{itemize}
+    \begin{itemize} [noitemsep,nolistsep]
 		   \item Make critical decision on project architecture, technology and how it should be build. 
 		   \item Design and implement big data pipeline to extract and preprocess features for training model. 
               \item Implement AutoML algorithm based on specification from fellow data scientists. 
@@ -87,7 +88,7 @@
               \item Write CI/CD pipeline to build and deploy (container group) in production environment.
     \end{itemize}
     \item \textit{Techstack}:
-    \begin{itemize}
+    \begin{itemize} [noitemsep,nolistsep]
         \item Modeling: Python - lightgbm, autogluon, numpy, pandas, matplotlib, pyspark
         \item Visualize and reporting: Python - pandas, numpy, matplotlib, plotly, papermill, jupyter
         \item Data Pipeline and Big Data: Python - luigi scheduling, Scala (Spark), Hadoop, Kerberos
@@ -100,10 +101,10 @@
 
 
 \textbf{Feature Store} (team of 4) \hfill {\em \textit{2020 - 2022}}
-\begin{itemize}
+\begin{itemize} [noitemsep,nolistsep]
     \item An initiation to centralize features across different teams for storing, processing, and accessing commonly used features, promoting feature reusability, feature discovery.
     \item \textit{My responsibilities}:
-    \begin{itemize}
+    \begin{itemize} [noitemsep,nolistsep]
        \item Make critical decision on project architecture, technology and how it should be build. 
        \item Design and implement feature register, metadata store.
        \item Design and Implement feature ingestion and feature extraction data pipeline (standardize features and optimize resources usage) 
@@ -113,7 +114,7 @@
     \end{itemize}
         
     \item \textit{Techstack}:
-    \begin{itemize}
+    \begin{itemize} [noitemsep,nolistsep]
         \item Backend: Java Servlet
         \item Data Pipeline and Big Data: Python - luigi scheduling, Airflow, Scala (Spark), Hadoop, Kerberos
         \item MySQL as operational database and feature metadata.
@@ -125,16 +126,16 @@
 
 
 \textbf{Lookalike} (solo project) \hfill {\em \textit{2020 - 2021}}
-\begin{itemize}
+\begin{itemize} [noitemsep,nolistsep]
     \item Build lookalike audience with custom filter conditions from given audience. The project help user expands their exist audiences.
     \item \textit{My responsibilities}:
-    \begin{itemize}
+    \begin{itemize} [noitemsep,nolistsep]
        \item Implement MinHash algorithm to find similarity between users vs given audience in context of big data.
        \item Implement microservice to integrate with data management platform.
        \item Implement workflow to generate lookalike audience on demand.
     \end{itemize}
     \item \textit{Techstack}:
-    \begin{itemize}
+    \begin{itemize} [noitemsep,nolistsep]
         \item Modeling: Python - lightgbm, numpy, pandas, matplotlib, pyspark
         \item Big Data Pipeline: Python - luigi scheduler, Scala (Spark), Hadoop, Kerberos
         \item Backend: receive inference requests from multiple platform. Java - Spring Boot
@@ -148,15 +149,15 @@
 {\bf \underline{Data Scientist}} \hfill {\em 2017 - 2020}
 
 \textbf{Pregnancy Prediction } (team of 2) \hfill {\em \textit{2019 - 2020}}
-\begin{itemize}
+\begin{itemize} [noitemsep,nolistsep]
     \item Predict whether a woman is pregnant. Served as analysis feature for downstream ads targeting campaign.
     \item \textit{My responsibilities}:
-    \begin{itemize}
+    \begin{itemize} [noitemsep,nolistsep]
        \item Researching and modeling a binary classifier to predict whether a target is pregnant 
        \item Implement big data pipeline (batch processing) to make monthly prediction on ~30 million targets 
     \end{itemize}
     \item \textit{Techstack}:
-    \begin{itemize}
+    \begin{itemize} [noitemsep,nolistsep]
         \item Modeling: Python - lightgbm, numpy, pandas, matplotlib, pyspark
         \item Data Pipeline and Big Data: Python + luigi as scheduler, Scala (Spark), Hadoop.
         \item Devops: git, docker gitlab CI
@@ -166,15 +167,15 @@
 
 
 \textbf{Recommendation system for zalo shop} (team of 5)  \hfill {\em \textit{2018 - 2019}}
-\begin{itemize}
+\begin{itemize} [noitemsep,nolistsep]
     \item A recommendation system for zalo shop that decide list of items to send notify user on daily. 
     \item \textit{My responsibilities}:
-		\begin{itemize}
+		\begin{itemize} [noitemsep,nolistsep]
 		   \item Implement recommendation algorithm in context of big data, use alternating least squares (ALS)
 		   \item Set up data pipeline to run the algorithm daily while optimize resources usage. 
 		\end{itemize}
     \item \textit{Techstack}:
-    \begin{itemize}
+    \begin{itemize} [noitemsep,nolistsep]
         \item Data Pipeline and Big Data: Apache Spark, Luigi scheduler 
     \end{itemize} 
     \item \textit{Impact}: User interaction with Zalo shop increase at least 20\%. 
@@ -183,17 +184,17 @@
 
 \textbf{Chatbot for Worldcup} (team of 5) \hfill {\em \textit{2017 - 2018}}
 
-\begin{itemize}
+\begin{itemize} [noitemsep,nolistsep]
     \item A chatbot that help Zalo users get useful information during the height of World Cup 2018. Increasing user interaction with Zalo platform without relying on operation team.
     \item Built based on multiple Machine Learning model, utilizing hand-crafted knowledge and rule-based logic.
     \item \textit{My responsibilities}:
-    \begin{itemize}
+    \begin{itemize} [noitemsep,nolistsep]
        \item Implement several NLP model and algorithm: name entity detection model,  sentences intent classification model, typo correction, approximate string matching algorithm
        \item Implement algorithm to generate Neo4j Cypher from user input use multiple models prediction.  
        \item Implement a web crawler to get real time goal and bet ratio in-match with delay of less than 5 minutes. 
     \end{itemize}
     \item \textit{Techstack}: 
-    \begin{itemize}
+    \begin{itemize} [noitemsep,nolistsep]
             \item NLP: Sentence classification, NER, and typo correction. Python (gensim, scikit-learn)
             \item Backend : Java servlet
             \item Database: Neo4j (graph database)
@@ -204,13 +205,13 @@
 
 \textbf{Spam Filter} (solo project) \hfill {\em \textit{2017 - 2018}}
 
-\begin{itemize}
+\begin{itemize} [noitemsep,nolistsep]
     \item A spam filter for public comment on news, official page.
     \item \textit{My responsibilities}:
-    \begin{itemize}
+    \begin{itemize} [noitemsep,nolistsep]
        \item Train a text classifier to detect spam. 
        \item Do error analysis and retrain model on weekly basis.
-    \end{itemize}
+    \end{itemize} [noitemsep,nolistsep]
     \item \textit{Techstack}: Python NLP - scikit-learn and gensim
     \item \textit{Impact}: Eliminate the need of manual moderation, reducing cost of operation
 \end{itemize}
